@@ -1,5 +1,17 @@
 온라인 패션 플랫폼 프로젝트입니다.  
 
+<br><br><br>
+
+
+## Table
+<img width="900" alt="스크린샷 2024-09-30 오전 11 27 28" src="https://github.com/user-attachments/assets/92192b67-2f67-4b96-b04b-516d6441f291">
+
+
+
+
+<br><br><br>
+
+
 
 ## 커밋 컨벤션  
 ◼️ 커밋 메시지는 제목 / 본문 / 꼬리말로 구성됩니다.  
